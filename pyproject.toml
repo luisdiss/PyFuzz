@@ -1,0 +1,6 @@
+[project]
+name = "fuzzer"
+version = "0.1.0"
+dependencies = [
+    "arl-compiler @ git+https://github.com/luisdiss/ARL-compiler.git"
+]
